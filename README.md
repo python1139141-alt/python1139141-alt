@@ -66,7 +66,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=python1139141-alt&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Shahbaz's GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=python1139141-alt&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=python1139141-alt&theme=tokyonight&hide_border=true&layout=compact&hide=html,css" alt="Top languages"/>
 </p>
 
 ---
